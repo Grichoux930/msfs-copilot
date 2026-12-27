@@ -4,16 +4,14 @@
   <meta charset="utf-8"/>
   <meta name="color-scheme" content="only light"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   NavCrew AI &mdash; Votre copilote IA pour MSFS
-  </title>
-  <meta content="NavCrew MSFS CoPilot : Glass Cockpit, copilote IA vocal FR/EN, SimConnect, checklists personnalisables et navigation pour MSFS 2020/2024. 9,99 $ US/mois, avec essai gratuit de 3 jours." name="description"/>
+  <title>NavCrew — Votre copilote gratuit pour MSFS 2020 et 2024</title>
+  <meta name="description" content="NavCrew devient gratuit pour MSFS 2020 et 2024 : Glass Cockpit, SimConnect, checklists et navigation sans abonnement NavCrew. IA facultative sur votre propre compte API OpenAI. Version gratuite en préparation.">
   <link href="favicon.ico" rel="icon"/>
   <link href="apple-touch-icon.png" rel="apple-touch-icon"/>
   <link href="site.webmanifest" rel="manifest"/>
   <meta content="#080e18" name="theme-color"/>
   <meta content="NavCrew &mdash; MSFS CoPilot" property="og:title"/>
-  <meta content="Glass Cockpit &middot; AI copilot FR/EN &middot; MSFS 2020 / 2024 &middot; $9.99 USD/month &middot; 3-day free trial" property="og:description"/>
+  <meta property="og:description" content="NavCrew goes free for MSFS 2020 and 2024. Glass Cockpit, SimConnect, checklists and navigation with no NavCrew subscription. Optional AI with your own OpenAI API account. Free release in preparation.">
   <meta content="https://navcrew.app/og-image.png" property="og:image"/>
   <meta content="website" property="og:type"/>
   <meta content="https://navcrew.app/" property="og:url"/>
@@ -47,56 +45,28 @@
 })();
 </script>
   <script defer src="flight-scene.js?v=6"></script>
-  <script defer="" src="site.js">
+  <script defer="" src="site.js?v=free1">
   </script>
   <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GPZQX5K71R">
   </script>
   <script>
    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GPZQX5K71R');
   </script>
-  <style id="navcrew-pricing-actions-fix">
-   #tarifs .pricing-actions{
-  display:grid !important;
-  grid-template-columns:1fr 1fr;
-  gap:12px !important;
-  width:100%;
-}
-#tarifs .pricing-actions .button{
-  min-height:68px;
-  display:flex !important;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  text-align:center;
-  text-decoration:none !important;
-  font-weight:800;
-  line-height:1.2;
-  padding:14px 18px;
-}
-#tarifs .pricing-actions .navcrew-trial-button,
-#tarifs .pricing-actions .navcrew-trial-button *{
-  color:#ffffff !important;
-}
-#tarifs .pricing-actions .navcrew-subscribe-button{
-  background:#0d2038 !important;
-  border:1px solid #0d2038 !important;
-  color:#ffffff !important;
-}
-#tarifs .pricing-actions .navcrew-subscribe-button span{
-  color:#ffffff !important;
-  opacity:1 !important;
-  visibility:visible !important;
-}
-#tarifs .pricing-actions .navcrew-subscribe-button:hover{
-  background:#153553 !important;
-  border-color:#153553 !important;
-}
-@media (max-width:720px){
-  #tarifs .pricing-actions{
-    grid-template-columns:1fr;
-  }
-}
-  </style>
+  <style id="navcrew-free-guide">
+  #tarifs .pricing-actions{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+  #tarifs .pricing-actions .button{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px}
+  #tarifs .nc-free-guide{margin-top:64px;padding-top:36px;border-top:1px solid #b9ceca;color:#102c38}
+  #tarifs .nc-free-guide h2{color:#102c38;font-size:clamp(29px,4vw,43px);margin:0 0 14px}
+  #tarifs .nc-free-guide>p{color:#526772;max-width:820px}
+  #tarifs .nc-free-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:24px 0}
+  #tarifs .nc-free-steps li{background:#fff;border:1px solid #c6d5d2;padding:24px;min-width:0}
+  #tarifs .nc-free-steps h3{color:#102c38;font-size:17px;line-height:1.35;margin:0 0 8px}
+  #tarifs .nc-free-steps p{font-size:14px;color:#526772;margin:0;line-height:1.6}
+  #tarifs .nc-release-status{background:#e6f2ef;border:1px solid #b9d3ca;padding:12px 14px;color:#1a5143;font-size:13px;line-height:1.5;margin:18px 0}
+  #tarifs .nc-cost-note{font-size:12px;color:#526772;line-height:1.6;margin:12px 0}
+  #tarifs .nc-free-steps .text-link{display:inline-flex;margin-top:14px;color:#24596b}
+  @media(max-width:740px){#tarifs .nc-free-steps{grid-template-columns:1fr}#tarifs .nc-free-guide{margin-top:38px;padding-top:24px}#tarifs .nc-free-steps li{padding:20px}}
+</style>
 
   <style id="navcrew-final-cta-aircraft">
     /* Final CTA — much more visible aircraft on desktop and mobile */
@@ -221,9 +191,7 @@
      </span>
     </a>
     <a href="index.html#tarifs">
-     <span data-en="Pricing">
-      Tarifs
-     </span>
+     <span data-en="Download">Téléchargement</span>
     </a>
    </nav>
    <div class="nav-actions">
@@ -236,9 +204,7 @@
      </button>
     </div>
     <a class="button primary" href="index.html#tarifs">
-     <span data-en="View plans">
-      D&eacute;couvrir l&rsquo;offre
-     </span>
+     <span data-en="Free version">Version gratuite</span>
      <span aria-hidden="true">
       &nearrow;
      </span>
@@ -251,23 +217,13 @@
      <div class="eyebrow">
       <span class="status-dot">
       </span>
-      <span data-en="YOUR AI COPILOT FOR MICROSOFT FLIGHT SIMULATOR">
-       VOTRE COPILOTE IA POUR MICROSOFT FLIGHT SIMULATOR
-      </span>
+      <span data-en="YOUR COPILOT FOR MICROSOFT FLIGHT SIMULATOR">VOTRE COPILOTE POUR MICROSOFT FLIGHT SIMULATOR</span>
      </div>
      <h1>
-      <span data-en="Your copilot.&lt;br&gt;&lt;em&gt;Powered by AI.&lt;/em&gt;">
-       Votre copilote.
-       <br/>
-       <em>
-        Propuls&eacute; par l&rsquo;IA.
-       </em>
-      </span>
+      <span data-en="Your copilot.&lt;br&gt;&lt;em&gt;No subscription.&lt;/em&gt;">Votre copilote.<br><em>Sans abonnement.</em></span>
      </h1>
      <p>
-      <span data-en="NavCrew AI. A crew mindset, on every flight.">
-       NavCrew AI. L&rsquo;esprit d&rsquo;&eacute;quipage, &agrave; chaque vol.
-      </span>
+      <span data-en="NavCrew goes free. AI is your choice.">NavCrew devient gratuit. L’IA, c’est vous qui choisissez.</span>
      </p>
     </div>
     <div class="hero-pitch">
@@ -275,22 +231,14 @@
       NAVCREW AI / MSFS COPILOT
      </span>
      <h2>
-      <span data-en="Speak. Prepare. Fly.&lt;br&gt;Your AI is with you.">
-       Parlez. Pr&eacute;parez. Pilotez.
-       <br/>
-       Votre IA vous accompagne.
-      </span>
+      <span data-en="Speak. Prepare. Fly.&lt;br&gt;With or without AI.">Parlez. Préparez. Pilotez.<br>Avec ou sans IA.</span>
      </h2>
      <p>
-      <span data-en="More than a conversational assistant: an AI copilot connected to your aircraft, following your flight and able to take supported actions. Get your approach chart analysed, tailor your checklists to your aircraft and procedures, and delegate supported actions to your copilot. Less to handle alone. More room to enjoy flying.">
-       Bien plus qu&rsquo;un assistant conversationnel : un copilote IA connect&eacute; &agrave; votre avion, qui suit votre vol et peut agir &agrave; vos c&ocirc;t&eacute;s. Faites analyser votre carte d&rsquo;approche, adaptez vos checklists &agrave; votre avion et &agrave; vos proc&eacute;dures, puis confiez les actions compatibles &agrave; votre copilote. Moins de t&acirc;ches &agrave; g&eacute;rer seul. Plus de place pour le plaisir de voler.
-      </span>
+      <span data-en="A copilot connected to your aircraft: Glass Cockpit, navigation, weather, radios and checklists, with no NavCrew fees. If you choose, add your own OpenAI API key to enable conversations, voice, search and screenshot analysis. You stay in control of your flights and AI usage.">Un copilote connecté à votre avion : Glass Cockpit, navigation, météo, radios et checklists, sans frais NavCrew. Si vous le souhaitez, ajoutez votre propre clé API OpenAI pour activer les conversations, la voix, la recherche et l’analyse de captures. Vous gardez le contrôle de vos vols et de votre utilisation IA.</span>
      </p>
      <div class="hero-buttons">
       <a class="button primary" href="#tarifs">
-       <span data-en="Meet my AI copilot">
-        D&eacute;couvrir mon copilote IA
-       </span>
+       <span data-en="Discover the free version">Découvrir la version gratuite</span>
        <span aria-hidden="true">
         &nearrow;
        </span>
@@ -305,9 +253,7 @@
       </a>
      </div>
      <p class="offer-line">
-      <span data-en="3 days free &middot; No credit card required &middot; MSFS 2020 &amp; 2024">
-       3 jours gratuits &middot; Aucune carte de cr&eacute;dit requise &middot; MSFS 2020 &amp; 2024
-      </span>
+      <span data-en="$0 for NavCrew · Optional AI at your expense · MSFS 2020 and 2024 · Free release in preparation">0 $ pour NavCrew · IA facultative à vos frais · MSFS 2020 et 2024 · Version gratuite en préparation</span>
      </p>
     </div>
    </section>
@@ -1122,127 +1068,39 @@
     </div>
    </section>
    <section id="tarifs">
-    <span id="licence">
-    </span>
+    <span id="licence"></span>
     <div class="pricing-layout">
-     <div class="pricing-copy">
-      <span class="eyebrow">
-       <span data-en="YOUR AI COPILOT. ONE SUBSCRIPTION.">
-        VOTRE COPILOTE IA. UN ABONNEMENT.
-       </span>
-      </span>
-      <h2>
-       <span data-en="Make your&lt;br&gt;next flight&lt;br&gt;&lt;em&gt;a NavCrew flight.&lt;/em&gt;">
-        Faites de votre
-        <br/>
-        prochain vol
-        <br/>
-        <em>
-         un vol NavCrew.
-        </em>
-       </span>
-      </h2>
-      <p>
-       <span data-en="Discover the difference a copilot makes. Enjoy 72 hours to find your bearings, talk to NavCrew and explore the Glass Cockpit on your own flights.">
-        D&eacute;couvrez ce que change un copilote &agrave; vos c&ocirc;t&eacute;s. Profitez de 72 heures pour prendre vos rep&egrave;res, parler &agrave; NavCrew et explorer le Glass Cockpit sur vos propres vols.
-       </span>
-      </p>
-      <a class="text-link" href="mailto:support@navcrew.app">
-       <span data-en="A question before you step aboard? &nearrow;">
-        Une question avant de monter &agrave; bord ? &nearrow;
-       </span>
-      </a>
-     </div>
-     <div class="price-card">
-      <div class="plan-top">
-       <b>
-        NAVCREW AI / PRO
-       </b>
-       <span>
-        <span data-en="SUBSCRIPTION AVAILABLE">
-         ABONNEMENT DISPONIBLE
-        </span>
-       </span>
+      <div class="pricing-copy">
+        <span class="eyebrow"><span data-en="A NEW MODEL. MORE FREEDOM.">UN NOUVEAU MODÈLE. PLUS DE LIBERTÉ.</span></span>
+        <h2><span data-en="NavCrew goes&lt;br&gt;&lt;em&gt;free.&lt;/em&gt;">NavCrew devient<br><em>gratuit.</em></span></h2>
+        <p><span data-en="No license to buy, no NavCrew subscription and no 72-hour limit. The new version lets you use flight tools without an OpenAI account. The AI copilot is a separate choice: enable it with your own API key.">Plus de licence à acheter, plus d’abonnement NavCrew et plus de limite de 72 heures. La nouvelle version vous laisse utiliser les fonctions de vol sans compte OpenAI. Le copilote IA est un choix indépendant : vous l’activez avec votre propre clé API.</span></p>
+        <p><span data-en="NavCrew does not provide AI credits or charge you for AI. If you use OpenAI, usage is billed by OpenAI on your account according to its pricing. Other third-party services may have their own terms.">NavCrew ne fournit pas de crédits IA et ne prélève aucuns frais pour l’IA. Si vous utilisez OpenAI, la consommation est facturée par OpenAI, sur votre compte, selon ses tarifs. Les autres services tiers peuvent également avoir leurs propres conditions.</span></p>
+        <a class="text-link" href="#fonctionnement"><span data-en="How it works ↗">Comprendre le fonctionnement ↗</span></a>
       </div>
-      <div class="price">
-       <span data-en="9.99">
-        9,99
-       </span>
-       <span>
-        $ US
-        <small>
-         /
-         <span data-en="month">
-          mois
-         </span>
-        </small>
-       </span>
+      <div class="price-card">
+        <div class="plan-top"><b>NAVCREW</b><span><span data-en="FREE VERSION">VERSION GRATUITE</span></span></div>
+        <div class="price"><span>0</span><span>$<small><span data-en="For NavCrew">Pour NavCrew</span></small></span></div>
+        <p class="trial"><span data-en="No NavCrew subscription. No paid activation.">Sans abonnement NavCrew. Sans activation payante.</span></p>
+        <ul><li><span data-en="Glass Cockpit and real-time SimConnect">Glass Cockpit et connexion SimConnect en temps réel</span></li>
+<li><span data-en="Customizable interactive checklists">Checklists interactives personnalisables</span></li>
+<li><span data-en="Map, route, weather, frequencies and Nav Log">Carte, route, météo, fréquences et Nav Log</span></li>
+<li><span data-en="Local Windows voice for supported announcements">Voix locale Windows pour les annonces compatibles</span></li>
+<li><span data-en="MSFS 2020 and 2024 on Windows">MSFS 2020 et 2024 sur Windows</span></li></ul>
+        <div class="nc-release-status" role="status"><span data-en="The new free version is in preparation. The installer will be available here once released.">La nouvelle version gratuite est en préparation. L’installateur sera disponible ici dès sa publication.</span></div>
+        <div class="pricing-actions"><a class="button primary" href="download.html"><span data-en="Prepare my installation">Préparer mon installation</span> <span aria-hidden="true">↗</span></a></div>
+        <p class="nc-cost-note"><span data-en="Optional AI: OpenAI API account, personal key and separate OpenAI billing. No OpenAI account is needed for local features.">IA optionnelle : compte API OpenAI, clé personnelle et facturation OpenAI séparée. Aucun compte OpenAI n’est nécessaire pour les fonctions locales.</span></p>
       </div>
-      <p class="trial">
-       <span data-en="AI at the service of your flight experience.">
-        L&rsquo;IA au service de votre exp&eacute;rience de vol.
-       </span>
-      </p>
-      <ul>
-       <li>
-        <span data-en="Glass Cockpit connected in real time">
-         Glass Cockpit connect&eacute; en temps r&eacute;el
-        </span>
-       </li>
-       <li>
-        <span data-en="French and English voice AI copilot">
-         Copilote IA vocal en fran&ccedil;ais et en anglais
-        </span>
-       </li>
-       <li>
-        <span data-en="Customizable interactive checklists and copilot actions">
-         Checklists interactives personnalisables et actions copilote
-        </span>
-       </li>
-       <li>
-        <span data-en="Weather, frequencies, route and Nav Log">
-         M&eacute;t&eacute;o, fr&eacute;quences, route et Nav Log
-        </span>
-       </li>
-       <li>
-        <span data-en="MSFS 2020 and MSFS 2024 on Windows">
-         MSFS 2020 et MSFS 2024 sur Windows
-        </span>
-       </li>
-      </ul>
-      <div class="pricing-actions" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
-       <a class="button primary navcrew-trial-button" href="https://download.navcrew.app/msfs-copilot/NavCrew-Setup.exe" rel="noopener" target="_blank">
-        <span data-en="Try free for 72 hours">
-         Essayez gratuitement pendant 72 heures
-        </span>
-        <span aria-hidden="true">
-         &nearrow;
-        </span>
-       </a>
-       <a class="button navcrew-subscribe-button" href="https://buy.stripe.com/8x2aEW23m6Gq8II7HcbbG01" rel="noopener" target="_blank">
-        <span data-en="Subscribe &mdash; $9.99 USD/month">
-         S&rsquo;abonner &mdash; 9,99 $ US/mois
-        </span>
-        <span aria-hidden="true">
-         &nearrow;
-        </span>
-       </a>
-      </div>
-      <div class="coming-soon-note">
-       <span class="status-dot">
-       </span>
-       <span data-en="SECURE PAYMENT WITH STRIPE">
-        PAIEMENT S&Eacute;CURIS&Eacute; AVEC STRIPE
-       </span>
-      </div>
-      <p class="pricing-note">
-       <span data-en="Enjoy a 72-hour free trial in the NavCrew app. No credit card required. After the trial, subscribe for $9.99 USD/month.">
-        Profitez d&rsquo;un essai gratuit de 72 heures dans l&rsquo;application NavCrew. Aucune carte de cr&eacute;dit requise. Apr&egrave;s l&rsquo;essai, abonnez-vous pour 9,99 $ US/mois.
-       </span>
-      </p>
-     </div>
     </div>
-   </section>
+    <div class="nc-free-guide" id="fonctionnement">
+      <h2><span data-en="How does it work?">Comment ça marche ?</span></h2>
+      <p><span data-en="You can use NavCrew without AI. To add the intelligent copilot, follow these steps after installing the new free version.">Vous pouvez utiliser NavCrew sans IA. Pour ajouter le copilote intelligent, voici les étapes à suivre après l’installation de la nouvelle version gratuite.</span></p>
+      <ol class="nc-free-steps">
+        <li><h3><span data-en="1. Install NavCrew">1. Installez NavCrew</span></h3><p><span data-en="Download the free release once available, launch MSFS 2020 or 2024, load a flight and connect SimConnect. No OpenAI account or NavCrew subscription is required for local tools.">Téléchargez la version gratuite dès sa publication, lancez MSFS 2020 ou 2024, chargez un vol et connectez SimConnect. Aucun compte OpenAI ni abonnement NavCrew n’est exigé pour les outils locaux.</span></p></li>
+        <li><h3><span data-en="2. Create your OpenAI API account">2. Créez votre compte API OpenAI</span></h3><p><span data-en="Only if you want AI: sign in to the OpenAI platform, set up API billing and create a personal key. ChatGPT Plus and API billing are separate.">Seulement si vous souhaitez l’IA : connectez-vous à la plateforme OpenAI, configurez sa facturation API et créez une clé personnelle. ChatGPT Plus et l’API sont facturés séparément.</span></p><a class="text-link" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer"><span data-en="Create an API key ↗">Créer une clé API ↗</span></a></li>
+        <li><h3><span data-en="3. Enable AI in NavCrew">3. Activez l’IA dans NavCrew</span></h3><p><span data-en="Open Settings &gt; personal OpenAI, paste your key, save it and run an AI test. Calls are billed to your OpenAI account. Remove the key to return to operation without AI.">Ouvrez Paramètres &gt; OpenAI personnel, collez votre clé, enregistrez-la et lancez un test d’IA. Les appels sont facturés à votre compte OpenAI. Vous pouvez supprimer la clé pour revenir à un fonctionnement sans IA.</span></p><a class="text-link" href="download.html#openai"><span data-en="Full setup guide ↗">Guide complet de configuration ↗</span></a></li>
+      </ol>
+    </div>
+  </section>
    <section id="faq">
     <div class="split-heading">
      <div>
@@ -1285,9 +1143,7 @@
        </span>
       </summary>
       <p>
-       <span data-en="Yes. NavCrew AI supports French and English voice conversations with Push-to-Talk to start speaking.">
-        Oui. NavCrew AI propose des &eacute;changes vocaux en fran&ccedil;ais et en anglais avec Push-to-Talk pour d&eacute;clencher la prise de parole.
-       </span>
+       <span data-en="Yes, with a configured OpenAI API key, NavCrew AI supports French and English voice conversations with Push-to-Talk. Without AI, supported local announcements can use Windows voice.">Oui, avec une clé API OpenAI configurée, NavCrew AI propose des échanges vocaux en français et en anglais avec Push-to-Talk. Sans IA, les annonces locales compatibles peuvent utiliser la voix Windows.</span>
       </p>
      </details>
      <details>
@@ -1309,23 +1165,14 @@
        </span>
       </summary>
       <p>
-       <span data-en="NavCrew supports SimBrief import and access to Navigraph charts. Accounts, subscriptions and access rights for those services are separate from your NavCrew subscription.">
-        NavCrew permet l&rsquo;import SimBrief et l&rsquo;acc&egrave;s aux cartes Navigraph. Les comptes, abonnements et droits d&rsquo;acc&egrave;s de ces services restent distincts de l&rsquo;abonnement NavCrew.
-       </span>
+       <span data-en="NavCrew supports SimBrief import and access to Navigraph charts. Third-party accounts, subscriptions and entitlements are separate from NavCrew and may incur charges.">NavCrew permet l’import SimBrief et l’accès aux cartes Navigraph. Les comptes, abonnements et droits d’accès de ces services tiers sont distincts de NavCrew et peuvent être payants.</span>
       </p>
      </details>
-     <details>
-      <summary>
-       <span data-en="How does the trial work?">
-        Comment fonctionne l&rsquo;essai ?
-       </span>
-      </summary>
-      <p>
-       <span data-en="Download NavCrew and start the 72-hour trial directly in the app. No payment card is required for the trial. When it ends, you can subscribe to NavCrew Pro for $9.99 USD/month.">
-        T&eacute;l&eacute;chargez NavCrew et d&eacute;marrez l&rsquo;essai de 72 h directement dans l&rsquo;application. Aucune carte bancaire n&rsquo;est requise pour l&rsquo;essai. &Agrave; la fin, vous pouvez vous abonner &agrave; NavCrew Pro pour 9,99 $ US/mois.
-       </span>
-      </p>
-     </details>
+     <details><summary><span data-en="Is NavCrew really free?">NavCrew est-il vraiment gratuit ?</span></summary><p><span data-en="The new NavCrew edition is free, with no paid license, subscription or limited trial. It is currently in preparation. External services, including the OpenAI API if you enable AI, may be billed separately.">La nouvelle édition NavCrew est gratuite, sans licence payante, abonnement ni période d’essai limitée. Elle est actuellement en préparation. Les services externes, notamment l’API OpenAI si vous activez l’IA, peuvent être facturés séparément.</span></p></details>
+<details><summary><span data-en="Can I use NavCrew without an OpenAI account?">Puis-je utiliser NavCrew sans compte OpenAI ?</span></summary><p><span data-en="Yes. Local flight tools, including Glass Cockpit, SimConnect and checklists, work without an OpenAI API key. Conversational AI, transcription and OpenAI voice are optional.">Oui. Les outils de vol locaux, dont le Glass Cockpit, SimConnect et les checklists, sont utilisables sans clé API OpenAI. L’IA conversationnelle, la transcription et la voix OpenAI restent facultatives.</span></p></details>
+<details><summary><span data-en="Is a ChatGPT Plus subscription enough?">Un abonnement ChatGPT Plus suffit-il ?</span></summary><p><span data-en="No. ChatGPT and the OpenAI API platform have separate billing. To use AI in NavCrew, you need an OpenAI API account, a personal key and active API billing or available credits.">Non. ChatGPT et la plateforme API OpenAI ont des facturations distinctes. Pour utiliser l’IA dans NavCrew, il vous faut un compte API OpenAI, une clé personnelle et une facturation API active ou des crédits disponibles.</span></p></details>
+<details><summary><span data-en="How much does AI cost?">Combien coûte l’IA ?</span></summary><p><span data-en="OpenAI bills you based on your usage and its pricing: text, voice, transcription and search may incur charges. NavCrew offers no AI plan. Check OpenAI pricing and your usage dashboard to monitor spending.">OpenAI vous facture selon votre utilisation et ses tarifs : texte, voix, transcription et recherche peuvent générer des frais. NavCrew ne propose pas de forfait IA. Consultez les tarifs et votre tableau d’utilisation OpenAI pour suivre vos dépenses.</span></p></details>
+<details><summary><span data-en="What happens to my existing license or subscription?">Qu’arrive-t-il à ma licence ou à mon abonnement actuel ?</span></summary><p><span data-en="The move to the new free offering does not automatically cancel an existing subscription. Email support@navcrew.app with questions about your current plan.">Le passage à la nouvelle offre gratuite ne résilie pas automatiquement un abonnement existant. Écrivez à support@navcrew.app pour toute question relative à votre offre actuelle.</span></p></details>
      <details>
       <summary>
        <span data-en="Is an internet connection required?">
@@ -1365,14 +1212,7 @@
       </em>
      </span>
     </h2>
-    <a class="button primary" href="https://buy.stripe.com/8x2aEW23m6Gq8II7HcbbG01" rel="noopener" target="_blank">
-     <span data-en="Subscribe to NavCrew">
-      S&rsquo;abonner &agrave; NavCrew
-     </span>
-     <span aria-hidden="true">
-      &nearrow;
-     </span>
-    </a>
+    <a class="button primary" href="download.html"><span data-en="Prepare your next flight">Préparer votre prochain vol</span> <span aria-hidden="true">↗</span></a>
    </section>
   </main>
   <footer>
