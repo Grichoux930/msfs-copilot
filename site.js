@@ -14,6 +14,7 @@ applyLanguage(language);
 document.querySelectorAll('a').forEach(anchor => anchor.addEventListener('click', () => {
   if (typeof gtag !== 'function') return;
   const href = anchor.getAttribute('href') || '';
-  if (href === 'download.html' || href.startsWith('download.html#')) gtag('event','view_download_guide',{event_category:'engagement'});
+  if (href.startsWith('https://download.navcrew.app/msfs-copilot/NavCrew-Setup.exe')) gtag('event','download_navcrew',{event_category:'engagement',version:'1.1.16'});
+  else if (href === 'download.html' || href.startsWith('download.html#')) gtag('event','view_download_guide',{event_category:'engagement'});
   else if (href === 'screenshots.html') gtag('event','view_screenshots_click',{event_category:'engagement'});
 }));
